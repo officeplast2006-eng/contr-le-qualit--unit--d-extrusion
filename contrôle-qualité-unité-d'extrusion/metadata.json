@@ -1,0 +1,6 @@
+{
+  "name": "Contrôle Qualité Unité d'Extrusion",
+  "description": "Application mobile de suivi et contrôle qualité en temps réel pour lignes d'extrusion avec validation séquentielle des paramètres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

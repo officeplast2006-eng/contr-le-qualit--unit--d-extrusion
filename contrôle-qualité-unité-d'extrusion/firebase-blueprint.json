@@ -1,0 +1,37 @@
+{
+  "entities": {
+    "ProductType": {
+      "title": "ProductType",
+      "description": "Fiche produit et formule standard pour extrusion",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "code": { "type": "string" }
+      }
+    },
+    "ControlRecord": {
+      "title": "ControlRecord",
+      "description": "Fiche de contrôle qualité d'extrusion",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "date": { "type": "string" },
+        "inspector": { "type": "string" },
+        "machine": { "type": "string" },
+        "lotNumber": { "type": "string" },
+        "productId": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": "ProductType",
+      "description": "Liste des fiches produits d'OfficePlast"
+    },
+    "/records/{recordId}": {
+      "schema": "ControlRecord",
+      "description": "Liste des fiches de contrôles validées"
+    }
+  }
+}
